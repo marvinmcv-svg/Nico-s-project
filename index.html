@@ -4,318 +4,422 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Money Skills For Everyone — A Changemakers Project by Nicolas Abuawad</title>
-  <meta name="description" content="Money skills shouldn't depend on your income. A passion project about free, practical, judgment-free personal finance classes for communities with limited economic resources." />
-  <meta name="theme-color" content="#0d1a2e" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23F2B94B'/><text x='50' y='66' font-size='48' text-anchor='middle' font-family='Georgia' font-weight='700' fill='%23162640'>$</text></svg>" />
+  <meta name="description" content="Hi, I'm Nicolas Abuawad. My Changemakers passion project: free, practical, judgment-free personal finance classes for communities with limited economic resources." />
+  <meta name="theme-color" content="#f7f3ea" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23142338'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='Georgia' font-style='italic' fill='%23F2B94B'>N</text></svg>" />
 </head>
-<body>
+<body class="is-loading">
   <!-- PRELOADER -->
-  <div class="loader" id="loader">
-    <div class="loader__coin"><span>$</span></div>
-    <div class="loader__count"><span id="loaderNum">0</span>%</div>
-    <div class="loader__label">Loading a fairer future</div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <p class="loader__name"><span>Nicolas</span> <span>Abuawad</span></p>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
   </div>
 
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-dot" id="cursorDot"></div>
   <div class="progress" id="progress"></div>
-  <div class="grain"></div>
 
-  <header class="nav">
-    <a href="#top" class="nav__logo"><span class="nav__coin">$</span> Money&nbsp;Skills&nbsp;For&nbsp;Everyone</a>
-    <nav class="nav__links">
-      <a href="#issue">Issue</a>
-      <a href="#causes">Causes</a>
-      <a href="#evidence">Evidence</a>
-      <a href="#solution">Solution</a>
-      <a href="#course">Course</a>
-      <a href="#launch">Launch</a>
-      <a href="#about">About</a>
-    </nav>
-    <div class="nav__hint"><kbd>←</kbd><kbd>→</kbd> present</div>
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand"><span class="nav__mono">N</span><span>Money Skills <em>for</em> Everyone</span></a>
+    <div class="nav__chapter" aria-live="polite"><span id="chapNum">Intro</span><b id="chapName">Hello</b></div>
+    <div class="nav__ctrl">
+      <button id="prevBtn" aria-label="Previous section"><i data-lucide="chevron-up"></i></button>
+      <button id="nextBtn" aria-label="Next section"><i data-lucide="chevron-down"></i></button>
+    </div>
   </header>
 
-  <aside class="dots" id="dots"></aside>
-
   <main id="top">
-    <!-- HERO -->
-    <section class="hero" data-section="Intro">
-      <canvas id="heroCanvas"></canvas>
-      <div class="hero__glow"></div>
-      <div class="hero__inner">
-        <p class="eyebrow hero__eyebrow"><span class="pulse"></span> A Changemakers Passion Project</p>
-        <h1 class="hero__title" id="heroTitle">
-          <span class="line">Money skills</span>
-          <span class="line">shouldn't depend</span>
-          <span class="line">on your <em class="gold">income.</em></span>
-        </h1>
-        <p class="hero__sub">The problems, real-world implications, and solutions behind <strong>accessible personal finance classes</strong> — for communities with limited economic resources.</p>
-        <div class="hero__meta">
-          <span>By Nicolas Abuawad</span>
-          <span class="scroll-cue">Scroll to explore <i></i></span>
+    <!-- ============ HERO: INTRODUCTION ============ -->
+    <section class="hero" data-section="Hello" data-num="Intro">
+      <svg class="hero__lines" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 100 100"><defs><pattern id="ruled" width="100" height="4" patternUnits="userSpaceOnUse"><line x1="0" y1="3.9" x2="100" y2="3.9" /></pattern></defs><rect width="100" height="100" fill="url(#ruled)" /></svg>
+      <div class="hero__grid wrap">
+        <div class="hero__text">
+          <p class="hero__hello">Hi, I'm <strong>Nicolas Abuawad</strong>.</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span class="ln">Money skills</span>
+            <span class="ln">shouldn't depend</span>
+            <span class="ln">on your <em class="hl">income<svg class="hl__mark" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 20 C 60 8, 140 26, 200 14 S 280 10, 296 16" /></svg></em>.</span>
+          </h1>
+          <p class="hero__sub">Today I'll walk you through my Changemakers passion project: why so many people never get to learn the basics of money, what that costs them, and how <strong>free, practical, judgment-free classes</strong> can help communities with limited economic resources.</p>
+          <nav class="agenda" aria-label="What I'll cover">
+            <p class="agenda__label">What I'll cover</p>
+            <ol>
+              <li><a href="#issue"><b>1</b>The issue</a></li>
+              <li><a href="#causes"><b>2</b>Root causes</a></li>
+              <li><a href="#implications"><b>3</b>Implications</a></li>
+              <li><a href="#evidence"><b>4</b>Evidence</a></li>
+              <li><a href="#solution"><b>5</b>The solution</a></li>
+              <li><a href="#course"><b>6</b>What to teach</a></li>
+              <li><a href="#activity"><b>7</b>In action</a></li>
+              <li><a href="#launch"><b>8</b>Launch plan</a></li>
+              <li><a href="#impact"><b>9</b>Impact</a></li>
+            </ol>
+          </nav>
+        </div>
+        <figure class="hero__figure">
+          <div class="hero__shape" aria-hidden="true"></div>
+          <div class="hero__photo"><img src="/nicolas-portrait.jpg" alt="Portrait of Nicolas Abuawad" width="780" height="1040" /></div>
+          <figcaption class="tag tag--a"><i data-lucide="sparkles"></i> Changemakers passion project</figcaption>
+          <div class="tag tag--b"><i data-lucide="book-open"></i> Personal finance for everyone</div>
+          <div class="tag tag--c"><i data-lucide="heart-handshake"></i> Free &amp; judgment-free</div>
+        </figure>
+      </div>
+      <a href="#why" class="hero__scroll"><span>Let's begin</span><i data-lucide="arrow-down"></i></a>
+    </section>
+
+    <!-- ============ WHY I CARE ============ -->
+    <section class="why" id="why" data-section="Why I care" data-num="Intro">
+      <div class="wrap why__grid">
+        <h2 class="why__q split-lines">“Everyone deserves <em>equal access</em> to education, no matter where they're born or how much money they have.”</h2>
+        <div class="why__body">
+          <p class="fade">I especially believe financial education should be available to everyone, because understanding money is an important part of building a successful future.</p>
+          <p class="why__goal fade"><i data-lucide="target"></i><span><b>My goal:</b> help people who may not have access to these opportunities learn about finances, and gain the knowledge they need to make better financial decisions.</span></p>
         </div>
       </div>
     </section>
 
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Accessible</span><b>✦</b><span>Practical</span><b>✦</b><span>Free of judgment</span><b>✦</b><span>Community-built</span><b>✦</b>
-        <span>Accessible</span><b>✦</b><span>Practical</span><b>✦</b><span>Free of judgment</span><b>✦</b><span>Community-built</span><b>✦</b>
-      </div>
-    </div>
-
-    <!-- 01 ISSUE -->
-    <section class="section issue" id="issue" data-section="The Issue">
-      <div class="container">
-        <p class="kicker"><span>01</span> The Issue</p>
-        <h2 class="title split">Financial knowledge is a <em class="teal">life skill.</em></h2>
-        <p class="lead reveal">People make money decisions every day — but many never get a chance to learn the basics.</p>
-        <div class="cards3">
-          <article class="tilt card card--light">
-            <div class="card__icon">🛒</div>
-            <h3>Everyday decisions</h3>
-            <p>Planning spending, comparing prices, understanding fees, saving for goals, and borrowing safely.</p>
-            <div class="card__shine"></div>
-          </article>
-          <article class="tilt card card--light">
-            <div class="card__icon">⚖️</div>
-            <h3>Unequal starting points</h3>
-            <p>Some people can learn from family, school, or professional advice. Others have fewer opportunities.</p>
-            <div class="card__shine"></div>
-          </article>
-          <article class="tilt card card--light">
-            <div class="card__icon">🎓</div>
-            <h3>Why classes matter</h3>
-            <p>Clear, practical lessons can help people ask better questions and make more informed choices.</p>
-            <div class="card__shine"></div>
-          </article>
+    <!-- ============ 1 ISSUE ============ -->
+    <section class="section issue" id="issue" data-section="The issue" data-num="1">
+      <div class="wrap issue__grid">
+        <div>
+          <header class="head">
+            <span class="head__n" aria-hidden="true">1</span>
+            <div>
+              <h2 class="title split">Financial knowledge is a <em class="c-teal">life skill.</em></h2>
+              <p class="lead fade">People make money decisions every day, but many never get a chance to learn the basics.</p>
+            </div>
+          </header>
+          <ul class="points">
+            <li class="fade"><span class="ico"><i data-lucide="shopping-cart"></i></span><div><h3>Everyday decisions</h3><p>Planning spending, comparing prices, understanding fees, saving for goals, and borrowing safely.</p></div></li>
+            <li class="fade"><span class="ico"><i data-lucide="scale"></i></span><div><h3>Unequal starting points</h3><p>Some people can learn from family, school, or professional advice. Others have fewer opportunities.</p></div></li>
+            <li class="fade"><span class="ico"><i data-lucide="graduation-cap"></i></span><div><h3>Why classes matter</h3><p>Clear, practical lessons can help people ask better questions and make more informed choices.</p></div></li>
+          </ul>
         </div>
-        <blockquote class="callout reveal">
-          <span class="callout__mark">“</span>
-          Financial education is <u>not a cure for poverty</u>. It is one tool that can make an unfair system easier to navigate.
-        </blockquote>
+        <div class="receipt-wrap" aria-label="Illustration: a receipt of everyday money decisions">
+          <div class="receipt" id="receipt">
+            <p class="receipt__h">One ordinary week</p>
+            <p class="receipt__sub">Every line is a money decision</p>
+            <ul>
+              <li><span>Rent share</span><b>$70.00</b></li>
+              <li><span>Groceries</span><b>$48.20</b></li>
+              <li><span>Bus pass</span><b>$20.00</b></li>
+              <li><span>Phone plan</span><b>$15.00</b></li>
+              <li class="is-q"><span>Late fee</span><b>$12.00</b></li>
+              <li class="is-q"><span>“Buy now, pay later”</span><b>$9.99/wk</b></li>
+            </ul>
+            <p class="receipt__total"><span>Total</span><b>?</b></p>
+          </div>
+          <p class="sticky-note">Where did this fee come from?<br/>What will this really cost?</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <blockquote class="pull fade">Financial education is <u>not a cure for poverty</u>. It is one tool that can make an unfair system easier to navigate.</blockquote>
       </div>
     </section>
 
-    <!-- 02 ROOT CAUSES : horizontal pinned -->
-    <section class="causes" id="causes" data-section="Root Causes">
+    <!-- ============ 2 ROOT CAUSES ============ -->
+    <section class="causes" id="causes" data-section="Root causes" data-num="2">
       <div class="causes__pin">
-        <div class="causes__head">
-          <p class="kicker kicker--light"><span>02</span> Root Causes</p>
-          <h2 class="title title--light">The problem is bigger than <em class="gold">“not knowing how to budget.”</em></h2>
-          <p class="lead lead--light">Low-income communities can face barriers that a classroom lesson alone cannot remove.</p>
+        <div class="wrap causes__head">
+          <header class="head head--light">
+            <span class="head__n" aria-hidden="true">2</span>
+            <div>
+              <h2 class="title">The problem is bigger than <em class="c-gold">“not knowing how to budget.”</em></h2>
+              <p class="lead">Low-income communities can face barriers that a classroom lesson alone cannot remove.</p>
+            </div>
+          </header>
         </div>
         <div class="causes__track" id="causesTrack">
-          <article class="hcard"><span class="hcard__n">01</span><div class="hcard__emoji">📉</div><h3>Income instability</h3><p>Irregular work, changing prices, and urgent expenses make planning difficult.</p></article>
-          <article class="hcard"><span class="hcard__n">02</span><div class="hcard__emoji">🚧</div><h3>Cost &amp; access</h3><p>Fees, distance, paperwork, and limited service options can block access.</p></article>
-          <article class="hcard"><span class="hcard__n">03</span><div class="hcard__emoji">⏳</div><h3>Learning barriers</h3><p>Limited time, confusing language, low numeracy confidence, or little internet access.</p></article>
-          <article class="hcard"><span class="hcard__n">04</span><div class="hcard__emoji">🤝</div><h3>Low trust</h3><p>Past bad experiences and unclear terms can make financial providers feel unsafe.</p></article>
-          <article class="hcard"><span class="hcard__n">05</span><div class="hcard__emoji">🔓</div><h3>Digital risks</h3><p>Scams, unsafe links, data privacy concerns, and unfamiliar apps create new risks.</p></article>
-          <div class="hcard hcard--end"><p>Five barriers.<br/><em class="gold">One</em> starting point:<br/>access.</p></div>
+          <article class="cause">
+            <div class="cause__art">
+              <svg viewBox="0 0 300 150" aria-hidden="true" class="art-income">
+                <line class="base" x1="20" y1="130" x2="280" y2="130" />
+                <rect x="30" y="60" width="26" height="70" rx="4" /><rect x="70" y="95" width="26" height="35" rx="4" /><rect x="110" y="40" width="26" height="90" rx="4" /><rect x="150" y="105" width="26" height="25" rx="4" /><rect x="190" y="70" width="26" height="60" rx="4" /><rect x="230" y="100" width="26" height="30" rx="4" />
+                <path class="trend" d="M43 58 L83 93 L123 38 L163 103 L203 68 L243 98" />
+              </svg>
+            </div>
+            <h3><b>1</b>Income instability</h3><p>Irregular work, changing prices, and urgent expenses make planning difficult.</p>
+          </article>
+          <article class="cause">
+            <div class="cause__art">
+              <svg viewBox="0 0 300 150" aria-hidden="true" class="art-access">
+                <path class="house" d="M30 110 V80 L55 60 L80 80 V110 Z" /><path class="house" d="M48 110 V94 H62 V110" />
+                <path class="route" d="M85 100 C 130 130, 150 30, 200 70 S 240 90, 250 60" />
+                <path class="pin" d="M250 58 c -12 -14 -16 -22 -16 -30 a16 16 0 0 1 32 0 c0 8 -4 16 -16 30z" /><circle class="pin-dot" cx="250" cy="28" r="5" />
+                <g class="fee"><rect x="140" y="20" width="58" height="26" rx="13" /><text x="169" y="38">+ fee</text></g>
+              </svg>
+            </div>
+            <h3><b>2</b>Cost &amp; access</h3><p>Fees, distance, paperwork, and limited service options can block access.</p>
+          </article>
+          <article class="cause">
+            <div class="cause__art">
+              <svg viewBox="0 0 300 150" aria-hidden="true" class="art-time">
+                <circle class="clock" cx="80" cy="75" r="50" /><line class="hand hand--m" x1="80" y1="75" x2="80" y2="38" /><line class="hand hand--h" x1="80" y1="75" x2="104" y2="75" /><circle cx="80" cy="75" r="4" class="dot" />
+                <rect class="doc" x="165" y="25" width="100" height="105" rx="8" />
+                <line class="txt" x1="180" y1="48" x2="250" y2="48" /><line class="txt" x1="180" y1="64" x2="240" y2="64" /><line class="txt" x1="180" y1="80" x2="252" y2="80" /><line class="txt" x1="180" y1="96" x2="226" y2="96" /><line class="txt" x1="180" y1="112" x2="244" y2="112" />
+              </svg>
+            </div>
+            <h3><b>3</b>Learning barriers</h3><p>Limited time, confusing language, low numeracy confidence, or little internet access.</p>
+          </article>
+          <article class="cause">
+            <div class="cause__art">
+              <svg viewBox="0 0 300 150" aria-hidden="true" class="art-trust">
+                <rect class="doc" x="40" y="15" width="120" height="125" rx="8" />
+                <line class="txt" x1="56" y1="38" x2="144" y2="38" /><line class="txt" x1="56" y1="54" x2="130" y2="54" />
+                <line class="fine" x1="56" y1="80" x2="144" y2="80" /><line class="fine" x1="56" y1="90" x2="140" y2="90" /><line class="fine" x1="56" y1="100" x2="144" y2="100" /><line class="fine" x1="56" y1="110" x2="128" y2="110" /><line class="fine" x1="56" y1="120" x2="138" y2="120" />
+                <g class="lens"><circle cx="190" cy="92" r="34" /><line x1="214" y1="116" x2="250" y2="140" /></g>
+                <text class="q" x="178" y="104">?</text>
+              </svg>
+            </div>
+            <h3><b>4</b>Low trust</h3><p>Past bad experiences and unclear terms can make financial providers feel unsafe.</p>
+          </article>
+          <article class="cause">
+            <div class="cause__art">
+              <svg viewBox="0 0 300 150" aria-hidden="true" class="art-digital">
+                <rect class="phone" x="95" y="8" width="110" height="140" rx="16" /><line class="txt" x1="135" y1="20" x2="165" y2="20" />
+                <g class="bubble"><rect x="108" y="38" width="84" height="44" rx="10" /><text x="150" y="56">You won $500!</text><text x="150" y="72" class="link">tap this link</text></g>
+                <g class="warn"><path d="M232 40 L262 92 H202 Z" /><line x1="232" y1="58" x2="232" y2="74" /><circle cx="232" cy="83" r="2.5" /></g>
+              </svg>
+            </div>
+            <h3><b>5</b>Digital risks</h3><p>Scams, unsafe links, data privacy concerns, and unfamiliar apps create new risks.</p>
+          </article>
+          <div class="cause cause--end"><p>Five barriers.<br/><em>One</em> starting point:<br/>access.</p></div>
         </div>
-        <div class="causes__bar"><i id="causesBar"></i></div>
+        <div class="wrap causes__bar"><i id="causesBar"></i></div>
       </div>
     </section>
 
-    <!-- 03 IMPLICATIONS : stacked cards -->
-    <section class="section implications" id="implications" data-section="Implications">
-      <div class="container">
-        <p class="kicker"><span>03</span> Implications</p>
-        <h2 class="title split">What happens when people <em class="coral">lack access</em> to financial education?</h2>
-      </div>
-      <div class="stack container">
-        <article class="stack__card" style="--c:#F2B94B">
-          <div class="stack__num">01</div>
-          <div><h3>Short-term pressure</h3><p>People may struggle to compare borrowing costs, plan bills, or prepare for unexpected expenses.</p></div>
-          <div class="stack__art">⏱</div>
-        </article>
-        <article class="stack__card" style="--c:#E0705C">
-          <div class="stack__num">02</div>
-          <div><h3>Missed opportunities</h3><p>People may not know how to compare account fees, understand savings options, or recognize useful protections.</p></div>
-          <div class="stack__art">🚪</div>
-        </article>
-        <article class="stack__card" style="--c:#1A8984">
-          <div class="stack__num">03</div>
-          <div><h3>Long-term inequality</h3><p>Knowledge gaps can compound existing disadvantages when some groups have more access to guidance than others.</p></div>
-          <div class="stack__art">📊</div>
-        </article>
-      </div>
-      <div class="container">
-        <p class="note reveal"><strong>Important:</strong> financial education cannot create income, affordable housing, fair wages, or accessible banking by itself.</p>
-      </div>
-    </section>
-
-    <!-- 04 EVIDENCE -->
-    <section class="section evidence" id="evidence" data-section="Evidence">
-      <div class="container">
-        <p class="kicker kicker--light"><span>04</span> Evidence</p>
-        <h2 class="title title--light split">What research <em class="gold">tells us.</em></h2>
-        <p class="lead lead--light reveal">A few findings help explain why this project matters — and why classes must be designed carefully.</p>
-
-        <div class="stats">
-          <div class="stat tilt">
-            <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring__bg"/><circle cx="60" cy="60" r="52" class="ring__fg" data-pct="60" style="stroke:#F2B94B"/></svg>
-            <div class="stat__num"><span class="count" data-to="60">0</span><small>/100</small></div>
-            <p class="stat__label">Average financial literacy score across <strong>39 economies</strong></p>
-            <span class="stat__src">OECD/INFE survey, 2023</span>
+    <!-- ============ 3 IMPLICATIONS ============ -->
+    <section class="impl" id="implications" data-section="Implications" data-num="3">
+      <div class="impl__pin">
+        <div class="wrap impl__grid">
+          <div class="impl__left">
+            <header class="head">
+              <span class="head__n" aria-hidden="true">3</span>
+              <h2 class="title title--md">What happens when people <em class="c-coral">lack access</em> to financial education?</h2>
+            </header>
+            <ol class="impl__steps" id="implSteps">
+              <li class="is-active"><span>Short-term pressure</span><p>People may struggle to compare borrowing costs, plan bills, or prepare for unexpected expenses.</p></li>
+              <li><span>Missed opportunities</span><p>People may not know how to compare account fees, understand savings options, or recognize useful protections.</p></li>
+              <li><span>Long-term inequality</span><p>Knowledge gaps can compound existing disadvantages when some groups have more access to guidance than others.</p></li>
+            </ol>
           </div>
-          <div class="stat tilt">
-            <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring__bg"/><circle cx="60" cy="60" r="52" class="ring__fg" data-pct="53" style="stroke:#E0705C"/></svg>
-            <div class="stat__num"><span class="count" data-to="53">0</span><small>/100</small></div>
-            <p class="stat__label">Average <strong>digital</strong> financial literacy score</p>
-            <span class="stat__src">OECD/INFE survey, 2023</span>
-          </div>
-          <div class="stat tilt">
-            <svg class="ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring__bg"/><circle cx="60" cy="60" r="52" class="ring__fg" data-pct="100" style="stroke:#3cc4bd"/></svg>
-            <div class="stat__num"><span class="count" data-to="126">0</span></div>
-            <p class="stat__label">Evaluations in a meta-analysis: education <strong>improved knowledge &amp; behavior</strong></p>
-            <span class="stat__src">Kaiser &amp; Menkhoff, 2017</span>
-          </div>
+          <figure class="impl__chart">
+            <svg viewBox="0 0 600 380" id="gapChart" aria-label="Conceptual illustration: two paths start together and drift apart over time">
+              <defs><linearGradient id="gapFill" x1="0" x2="1"><stop offset="0" stop-color="#e2674f" stop-opacity="0" /><stop offset="1" stop-color="#e2674f" stop-opacity=".28" /></linearGradient></defs>
+              <line class="axis" x1="40" y1="330" x2="580" y2="330" />
+              <line class="axis" x1="40" y1="30" x2="40" y2="330" />
+              <path class="gap" id="gapArea" d="M60 250 C 200 230, 330 160, 560 60 L 560 300 C 380 285, 220 270, 60 250 Z" />
+              <path class="ln-a" id="lnA" d="M60 250 C 200 230, 330 160, 560 60" />
+              <path class="ln-b" id="lnB" d="M60 250 C 220 270, 380 285, 560 300" />
+              <g class="mark" id="m1"><line x1="170" y1="40" x2="170" y2="330" /><circle cx="170" cy="250" r="7" /><text x="170" y="354">Short term</text></g>
+              <g class="mark" id="m2"><line x1="350" y1="40" x2="350" y2="330" /><circle cx="350" cy="230" r="7" /><text x="350" y="354">Opportunities</text></g>
+              <g class="mark" id="m3"><line x1="540" y1="40" x2="540" y2="330" /><circle cx="540" cy="180" r="7" /><text x="540" y="354">Long term</text></g>
+              <text class="lbl lbl-a" x="560" y="46">With guidance</text>
+              <text class="lbl lbl-b" x="560" y="322">Without access</text>
+            </svg>
+            <figcaption>Conceptual illustration, not data: small gaps in knowledge can grow over time.</figcaption>
+          </figure>
         </div>
+        <div class="wrap"><p class="impl__note"><i data-lucide="info"></i><span><b>Important:</b> financial education cannot create income, affordable housing, fair wages, or accessible banking by itself.</span></p></div>
+      </div>
+    </section>
 
-        <div class="findings">
-          <div class="finding reveal"><span class="finding__tag">OECD · Knowledge gaps</span><p>Across 39 economies in its 2023 survey, the average financial literacy score was <b>60/100</b>; digital financial literacy averaged <b>53/100</b>.</p></div>
-          <div class="finding reveal"><span class="finding__tag">OECD · Unequal outcomes</span><p>PISA 2022 found students from <b>disadvantaged</b> socioeconomic backgrounds scored significantly lower in financial literacy <b>in every participating system</b>.</p></div>
-          <div class="finding reveal"><span class="finding__tag">Research · Education can help</span><p>A meta-analysis of <b>126 evaluations</b> found financial education improved knowledge and behavior — though effects varied and were <b>weaker on average for low-income groups</b>. Design matters.</p></div>
+    <!-- ============ 4 EVIDENCE ============ -->
+    <section class="section evidence" id="evidence" data-section="Evidence" data-num="4">
+      <div class="wrap">
+        <header class="head head--light">
+          <span class="head__n" aria-hidden="true">4</span>
+          <div>
+            <h2 class="title split">What research <em class="c-gold">tells us.</em></h2>
+            <p class="lead fade">A few findings explain why this project matters, and why classes must be designed carefully.</p>
+          </div>
+        </header>
+
+        <div class="facts">
+          <article class="fact">
+            <div class="waffle" data-on="60" data-color="gold"></div>
+            <div class="fact__txt">
+              <p class="fact__num"><span class="count" data-to="60">0</span><small>/100</small></p>
+              <h3>Average financial literacy score</h3>
+              <p>Across <b>39 economies</b> in the OECD's 2023 adult survey. Digital financial literacy averaged even lower: <b>53/100</b>.</p>
+              <cite>OECD/INFE International Survey, 2023</cite>
+            </div>
+          </article>
+          <article class="fact">
+            <div class="compare">
+              <div class="compare__row"><span>Advantaged students</span><i class="compare__bar compare__bar--hi"></i></div>
+              <div class="compare__row"><span>Disadvantaged students</span><i class="compare__bar compare__bar--lo"></i></div>
+              <p class="compare__note">Shape only: the gap appeared in every system</p>
+            </div>
+            <div class="fact__txt">
+              <p class="fact__num fact__num--word">Every</p>
+              <h3>participating system showed a gap</h3>
+              <p>In PISA 2022, students from <b>disadvantaged</b> socioeconomic backgrounds scored significantly lower in financial literacy.</p>
+              <cite>OECD, PISA 2022 Results (Vol. IV)</cite>
+            </div>
+          </article>
+          <article class="fact">
+            <div class="squares" data-n="126"></div>
+            <div class="fact__txt">
+              <p class="fact__num"><span class="count" data-to="126">0</span></p>
+              <h3>evaluations in one meta-analysis</h3>
+              <p>Financial education <b>improved knowledge and behavior</b>, but effects varied and were <b>weaker on average for low-income groups</b>. Design matters.</p>
+              <cite>Kaiser &amp; Menkhoff, 2017</cite>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 05 SOLUTION : flip cards -->
-    <section class="section solution" id="solution" data-section="The Solution">
-      <div class="container">
-        <p class="kicker"><span>05</span> The Solution</p>
-        <h2 class="title split">Build classes around <em class="teal">real life.</em></h2>
-        <p class="lead reveal">The goal is not to tell people what to do with their money. It is to give them <strong>tools and confidence</strong>. <span class="hint">Tap a card to flip it ↻</span></p>
-        <div class="flips">
-          <div class="flip" tabindex="0"><div class="flip__inner">
-            <div class="flip__face flip__front" style="--c:#1A8984"><span class="flip__n">1</span><div class="flip__emoji">📍</div><h3>Make it free &amp; local</h3></div>
-            <div class="flip__face flip__back"><p>Partner with schools, libraries, community centers, and trusted nonprofits.</p></div>
-          </div></div>
-          <div class="flip" tabindex="0"><div class="flip__inner">
-            <div class="flip__face flip__front" style="--c:#F2B94B"><span class="flip__n">2</span><div class="flip__emoji">🧩</div><h3>Keep it practical</h3></div>
-            <div class="flip__face flip__back"><p>Use everyday examples, simple language, visuals, and hands-on activities.</p></div>
-          </div></div>
-          <div class="flip" tabindex="0"><div class="flip__inner">
-            <div class="flip__face flip__front" style="--c:#E0705C"><span class="flip__n">3</span><div class="flip__emoji">🫶</div><h3>Respect real constraints</h3></div>
-            <div class="flip__face flip__back"><p>Teach flexible plans for irregular income; <b>never shame</b> people for not saving.</p></div>
-          </div></div>
-          <div class="flip" tabindex="0"><div class="flip__inner">
-            <div class="flip__face flip__front" style="--c:#3f6fb0"><span class="flip__n">4</span><div class="flip__emoji">🚪</div><h3>Make access easy</h3></div>
-            <div class="flip__face flip__back"><p>Short sessions, translated materials, childcare-aware timing, and paper options.</p></div>
-          </div></div>
-          <div class="flip" tabindex="0"><div class="flip__inner">
-            <div class="flip__face flip__front" style="--c:#162640"><span class="flip__n">5</span><div class="flip__emoji">🛡️</div><h3>Protect participants</h3></div>
-            <div class="flip__face flip__back"><p>No sales pitches, no collection of personal account details, no pressure to share stories.</p></div>
-          </div></div>
+    <!-- ============ 5 SOLUTION ============ -->
+    <section class="section solution" id="solution" data-section="The solution" data-num="5">
+      <div class="wrap">
+        <header class="head">
+          <span class="head__n" aria-hidden="true">5</span>
+          <div>
+            <h2 class="title split">Build classes around <em class="c-teal">real life.</em></h2>
+            <p class="lead fade">The goal is not to tell people what to do with their money. It is to give them <strong>tools and confidence</strong>.</p>
+          </div>
+        </header>
+        <div class="accord" id="accord" role="tablist">
+          <button class="acc is-open" style="--c:#1a7f7a" role="tab" aria-selected="true"><span class="acc__n">1</span><i data-lucide="map-pin"></i><h3>Make it free &amp; local</h3><p>Partner with schools, libraries, community centers, and trusted nonprofits.</p></button>
+          <button class="acc" style="--c:#b9821c" role="tab" aria-selected="false"><span class="acc__n">2</span><i data-lucide="puzzle"></i><h3>Keep it practical</h3><p>Use everyday examples, simple language, visuals, and hands-on activities.</p></button>
+          <button class="acc" style="--c:#c8553f" role="tab" aria-selected="false"><span class="acc__n">3</span><i data-lucide="heart-handshake"></i><h3>Respect real constraints</h3><p>Teach flexible plans for irregular income, and <b>never shame</b> people for not saving.</p></button>
+          <button class="acc" style="--c:#35609e" role="tab" aria-selected="false"><span class="acc__n">4</span><i data-lucide="door-open"></i><h3>Make access easy</h3><p>Short sessions, translated materials, childcare-aware timing, and paper options.</p></button>
+          <button class="acc" style="--c:#142338" role="tab" aria-selected="false"><span class="acc__n">5</span><i data-lucide="shield-check"></i><h3>Protect participants</h3><p>No sales pitches, no collection of personal account details, no pressure to share stories.</p></button>
         </div>
+        <p class="hint fade"><i data-lucide="mouse-pointer-click"></i> Click or hover each principle to open it</p>
       </div>
     </section>
 
-    <!-- 06 COURSE : 3D carousel -->
-    <section class="course" id="course" data-section="What To Teach">
+    <!-- ============ 6 COURSE ============ -->
+    <section class="course" id="course" data-section="What to teach" data-num="6">
       <div class="course__pin">
-        <div class="course__head container">
-          <p class="kicker kicker--light"><span>06</span> What To Teach</p>
-          <h2 class="title title--light">A beginner course in <em class="gold">six short modules.</em></h2>
-          <p class="lead lead--light">Each module: an example, a simple activity, and time for questions.</p>
-        </div>
-        <div class="carousel" id="carousel">
-          <div class="carousel__ring" id="ring">
-            <div class="mod" style="--i:0;--c:#F2B94B"><span class="mod__n">Module 1</span><div class="mod__emoji">💡</div><h3>Money basics</h3><p>Needs vs. wants; income and expenses</p></div>
-            <div class="mod" style="--i:1;--c:#3cc4bd"><span class="mod__n">Module 2</span><div class="mod__emoji">📅</div><h3>Flexible budgeting</h3><p>Plan with weekly, monthly, or irregular income</p></div>
-            <div class="mod" style="--i:2;--c:#E0705C"><span class="mod__n">Module 3</span><div class="mod__emoji">🎯</div><h3>Saving for goals</h3><p>Small goals, emergency planning, realistic trade-offs</p></div>
-            <div class="mod" style="--i:3;--c:#7fa7e0"><span class="mod__n">Module 4</span><div class="mod__emoji">🏦</div><h3>Banking &amp; fees</h3><p>Accounts, transfers, fees, and how to compare options</p></div>
-            <div class="mod" style="--i:4;--c:#c79bf0"><span class="mod__n">Module 5</span><div class="mod__emoji">💳</div><h3>Borrowing &amp; debt</h3><p>Interest, repayment, total cost, and warning signs</p></div>
-            <div class="mod" style="--i:5;--c:#8fe3a8"><span class="mod__n">Module 6</span><div class="mod__emoji">🔐</div><h3>Digital safety</h3><p>Scams, passwords, privacy, and safe payments</p></div>
+        <div class="wrap course__grid">
+          <div class="course__left">
+            <header class="head head--light">
+              <span class="head__n" aria-hidden="true">6</span>
+              <div>
+                <h2 class="title title--md">A beginner course in <em class="c-gold">six short modules.</em></h2>
+                <p class="lead">Each module: an example, a simple activity, and time for questions.</p>
+              </div>
+            </header>
+            <ol class="modlist" id="modlist">
+              <li class="is-active" style="--c:#f2b94b"><b>1</b>Money basics</li>
+              <li style="--c:#4fd1c5"><b>2</b>Flexible budgeting</li>
+              <li style="--c:#f08a74"><b>3</b>Saving for goals</li>
+              <li style="--c:#8fb4ec"><b>4</b>Banking &amp; fees</li>
+              <li style="--c:#cfa8f5"><b>5</b>Borrowing &amp; debt</li>
+              <li style="--c:#93e4ac"><b>6</b>Digital safety</li>
+            </ol>
+          </div>
+          <div class="carousel" id="carousel">
+            <div class="carousel__ring" id="ring">
+              <div class="mod" style="--i:0;--c:#f2b94b"><span class="mod__n">Module 1</span><i data-lucide="lightbulb"></i><h3>Money basics</h3><p>Needs vs. wants; income and expenses</p></div>
+              <div class="mod" style="--i:1;--c:#4fd1c5"><span class="mod__n">Module 2</span><i data-lucide="calendar-range"></i><h3>Flexible budgeting</h3><p>Plan with weekly, monthly, or irregular income</p></div>
+              <div class="mod" style="--i:2;--c:#f08a74"><span class="mod__n">Module 3</span><i data-lucide="target"></i><h3>Saving for goals</h3><p>Small goals, emergency planning, realistic trade-offs</p></div>
+              <div class="mod" style="--i:3;--c:#8fb4ec"><span class="mod__n">Module 4</span><i data-lucide="landmark"></i><h3>Banking &amp; fees</h3><p>Accounts, transfers, fees, and how to compare options</p></div>
+              <div class="mod" style="--i:4;--c:#cfa8f5"><span class="mod__n">Module 5</span><i data-lucide="credit-card"></i><h3>Borrowing &amp; debt</h3><p>Interest, repayment, total cost, and warning signs</p></div>
+              <div class="mod" style="--i:5;--c:#93e4ac"><span class="mod__n">Module 6</span><i data-lucide="shield-check"></i><h3>Digital safety</h3><p>Scams, passwords, privacy, and safe payments</p></div>
+            </div>
           </div>
         </div>
-        <p class="course__foot container">Use the local currency and examples people recognize. <span>Never assume everyone has a bank account, smartphone, or steady paycheck.</span></p>
+        <p class="wrap course__foot">Use the local currency and examples people recognize. <b>Never assume everyone has a bank account, smartphone, or steady paycheck.</b></p>
       </div>
     </section>
 
-    <!-- 07 ACTIVITY : interactive simulator -->
-    <section class="section activity" id="activity" data-section="In Action">
-      <div class="container">
-        <p class="kicker"><span>07</span> Classroom In Action</p>
-        <h2 class="title split">Try it: make a plan for a <em class="coral">changing income.</em></h2>
-        <p class="lead reveal">A respectful simulation teaches choices without asking anyone to reveal their real finances. Meet a <strong>fictional household</strong>. Pick a week and see how a flexible plan adapts.</p>
+    <!-- ============ 7 ACTIVITY ============ -->
+    <section class="section activity" id="activity" data-section="In action" data-num="7">
+      <div class="wrap">
+        <header class="head">
+          <span class="head__n" aria-hidden="true">7</span>
+          <div>
+            <h2 class="title split">Try it: plan for a <em class="c-coral">changing income.</em></h2>
+            <p class="lead fade">A respectful simulation teaches choices without asking anyone to reveal their real finances. Meet a <strong>fictional household</strong>, pick a week, and see how a flexible plan adapts.</p>
+          </div>
+        </header>
 
-        <div class="sim reveal">
+        <div class="sim fade">
           <div class="sim__controls">
-            <div class="sim__weeks" id="weeks">
+            <div class="sim__weeks" id="weeks" role="group" aria-label="Choose a week">
               <button data-w="0" class="is-active">Week 1</button>
               <button data-w="1">Week 2</button>
               <button data-w="2">Week 3</button>
               <button data-w="3">Week 4</button>
             </div>
-            <label class="sim__toggle"><input type="checkbox" id="surprise" /> <span></span> Add an unexpected expense <em>(broken phone screen: 40)</em></label>
+            <label class="sim__toggle"><input type="checkbox" id="surprise" /> <span></span> Add an unexpected expense <em>(cracked phone screen, $40)</em></label>
           </div>
           <div class="sim__body">
             <div class="sim__income">
               <span>This week's income</span>
-              <strong><span id="incomeVal">0</span> <small>coins</small></strong>
-              <div class="sim__coins" id="coinPile"></div>
+              <strong>$<span id="incomeVal">0</span></strong>
+              <div class="sim__split" id="split"></div>
+              <p class="sim__legend">Where every dollar goes</p>
             </div>
             <div class="sim__plan" id="plan"></div>
           </div>
           <p class="sim__msg" id="simMsg"></p>
         </div>
 
-        <div class="steps3">
-          <div class="step3 tilt"><span>The scenario</span><p>A fictional household receives different amounts each week. It has essential costs, a small goal, and one unexpected expense.</p></div>
-          <div class="step3 tilt"><span>The challenge</span><p>In small groups, sort expenses by priority, create a flexible plan, and decide what questions to ask before choosing a financial service.</p></div>
-          <div class="step3 tilt"><span>The reflection</span><p>What changed when income changed? Which costs were hard to predict? What support or information would help?</p></div>
-        </div>
-        <p class="note reveal"><strong>Key lesson:</strong> a budget is a planning tool — not a measure of someone's worth or effort.</p>
+        <ol class="flow">
+          <li class="fade"><b>The scenario</b><p>A fictional household receives different amounts each week. It has essential costs, a small goal, and one unexpected expense.</p></li>
+          <li class="fade"><b>The challenge</b><p>In small groups, sort expenses by priority, create a flexible plan, and decide what to ask before choosing a financial service.</p></li>
+          <li class="fade"><b>The reflection</b><p>What changed when income changed? Which costs were hard to predict? What support or information would help?</p></li>
+        </ol>
+        <p class="keyline fade"><b>Key lesson:</b> a budget is a planning tool, not a measure of someone's worth or effort.</p>
       </div>
     </section>
 
-    <!-- 08 LAUNCH : timeline -->
-    <section class="section launch" id="launch" data-section="Launch Plan">
-      <div class="container">
-        <p class="kicker kicker--light"><span>08</span> Making It Work</p>
-        <h2 class="title title--light split">How to launch the <em class="gold">passion project.</em></h2>
-        <p class="lead lead--light reveal">Start small, listen to the community, and improve the program using feedback.</p>
+    <!-- ============ 8 LAUNCH ============ -->
+    <section class="section launch" id="launch" data-section="Launch plan" data-num="8">
+      <div class="wrap">
+        <header class="head head--light">
+          <span class="head__n" aria-hidden="true">8</span>
+          <div>
+            <h2 class="title split">How to launch the <em class="u-gold">passion project.</em></h2>
+            <p class="lead fade">Start small, listen to the community, and improve the program using feedback.</p>
+          </div>
+        </header>
         <div class="timeline" id="timeline">
-          <svg class="timeline__svg" viewBox="0 0 1000 200" preserveAspectRatio="none"><path id="tlPath" d="M0,100 C150,20 250,180 375,100 S600,20 625,100 S850,180 1000,100" /></svg>
-          <div class="tstep"><div class="tstep__dot">1</div><h3>Listen</h3><p>Ask community partners what topics and times are most useful.</p></div>
-          <div class="tstep"><div class="tstep__dot">2</div><h3>Partner</h3><p>Work with a school, library, community center, or nonprofit.</p></div>
-          <div class="tstep"><div class="tstep__dot">3</div><h3>Pilot</h3><p>Run a free 3–4 session trial with printed and phone-friendly materials.</p></div>
-          <div class="tstep"><div class="tstep__dot">4</div><h3>Improve</h3><p>Collect anonymous feedback and update lessons before expanding.</p></div>
+          <svg class="timeline__svg" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path id="tlPath" d="M40,60 C200,0 300,120 375,60 S560,0 625,60 S820,120 960,60" /></svg>
+          <div class="tstep"><div class="tstep__dot"><i data-lucide="ear"></i></div><h3>Listen</h3><p>Ask community partners what topics and times are most useful.</p></div>
+          <div class="tstep"><div class="tstep__dot"><i data-lucide="handshake"></i></div><h3>Partner</h3><p>Work with a school, library, community center, or nonprofit.</p></div>
+          <div class="tstep"><div class="tstep__dot"><i data-lucide="presentation"></i></div><h3>Pilot</h3><p>Run a free 3–4 session trial with printed and phone-friendly materials.</p></div>
+          <div class="tstep"><div class="tstep__dot"><i data-lucide="refresh-cw"></i></div><h3>Improve</h3><p>Collect anonymous feedback and update lessons before expanding.</p></div>
         </div>
-        <div class="formula reveal">
+        <div class="formula">
           <div><b>1</b> partner</div><i>+</i><div><b>1</b> small group</div><i>+</i><div><b>1</b> clear goal</div><i>=</i><div class="formula__res">a simple first version</div>
         </div>
       </div>
     </section>
 
-    <!-- 09 IMPACT -->
-    <section class="section impact" id="impact" data-section="Impact">
-      <div class="container">
-        <p class="kicker"><span>09</span> Measuring Impact</p>
-        <h2 class="title split">How will we know the classes are <em class="teal">helping?</em></h2>
-        <p class="lead reveal">Measure <strong>learning and confidence</strong> — not how much money participants have.</p>
-        <div class="cards3">
-          <article class="tilt card card--dark"><div class="card__icon">🔁</div><h3>Before &amp; after</h3><p>Short anonymous questions about budgeting, fees, interest, borrowing, and digital safety.</p><div class="card__shine"></div></article>
-          <article class="tilt card card--dark"><div class="card__icon">🛠️</div><h3>Practical skills</h3><p>Can participants complete a sample budget, compare two fictional offers, and identify scam warning signs?</p><div class="card__shine"></div></article>
-          <article class="tilt card card--dark"><div class="card__icon">💬</div><h3>Participant experience</h3><p>Was the class understandable, respectful, accessible, and relevant? What should change?</p><div class="card__shine"></div></article>
+    <!-- ============ 9 IMPACT ============ -->
+    <section class="section impact" id="impact" data-section="Impact" data-num="9">
+      <div class="wrap">
+        <header class="head">
+          <span class="head__n" aria-hidden="true">9</span>
+          <div>
+            <h2 class="title split">How will we know the classes are <em class="c-teal">helping?</em></h2>
+            <p class="lead fade">Measure <strong>learning and confidence</strong>, not how much money participants have.</p>
+          </div>
+        </header>
+        <div class="measures">
+          <article class="measure fade"><i data-lucide="repeat"></i><h3>Before &amp; after</h3><p>Short anonymous questions about budgeting, fees, interest, borrowing, and digital safety.</p></article>
+          <article class="measure fade"><i data-lucide="clipboard-check"></i><h3>Practical skills</h3><p>Can participants complete a sample budget, compare two fictional offers, and spot scam warning signs?</p></article>
+          <article class="measure fade"><i data-lucide="message-circle-heart"></i><h3>Participant experience</h3><p>Was the class understandable, respectful, accessible, and relevant? What should change?</p></article>
         </div>
-        <div class="success reveal">
+        <div class="success fade">
           <span>Success could mean</span>
-          <ul><li>✓ Better understanding</li><li>✓ More confidence asking questions</li><li>✓ Knowing where to find trustworthy help</li></ul>
+          <ul><li><i data-lucide="check"></i>Better understanding</li><li><i data-lucide="check"></i>More confidence asking questions</li><li><i data-lucide="check"></i>Knowing where to find trustworthy help</li></ul>
         </div>
       </div>
     </section>
 
-    <!-- BIG IDEA -->
-    <section class="bigidea" id="bigidea" data-section="The Big Idea">
-      <canvas id="netCanvas"></canvas>
-      <div class="bigidea__inner container">
-        <p class="kicker kicker--light">The Big Idea</p>
+    <!-- ============ BIG IDEA ============ -->
+    <section class="bigidea" id="bigidea" data-section="The big idea" data-num="★">
+      <canvas id="netCanvas" aria-hidden="true"></canvas>
+      <div class="bigidea__inner wrap">
         <h2 class="bigidea__text" id="bigText">Financial education should be accessible, practical, and free of judgment.</h2>
-        <p class="bigidea__sub reveal">People do not need lectures about working harder. They need <b>useful information</b>, <b>fair access</b>, and the <b>freedom to make informed choices</b>.</p>
+        <p class="bigidea__sub fade">People do not need lectures about working harder. They need <b>useful information</b>, <b>fair access</b>, and the <b>freedom to make informed choices</b>.</p>
         <div class="bigidea__cta">
           <span class="big1">Start with one class.</span>
           <span class="big2">Build with the community.</span>
@@ -323,36 +427,17 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section about" id="about" data-section="About Me">
-      <div class="container about__grid">
-        <div class="about__photoWrap">
-          <div class="about__photo tilt" id="photoCard">
-            <img src="/nicolas.jpg" alt="Nicolas Abuawad" />
-            <div class="about__badge">Changemaker</div>
-            <div class="card__shine"></div>
-          </div>
-        </div>
-        <div class="about__text">
-          <p class="kicker"><span>✦</span> Who am I?</p>
-          <h2 class="title split">Hi, I'm <em class="teal">Nicolas Abuawad.</em></h2>
-          <p class="reveal">I created this project because I believe <b>everyone deserves equal access to education</b>. No matter where someone is born or how much money they have, they should have the same opportunities to learn and gain knowledge.</p>
-          <p class="reveal">I especially believe that financial education should be available to everyone, since understanding money is an important part of building a successful future.</p>
-          <p class="reveal about__goal">My goal: help people who may not have access to these opportunities learn about finances — and gain the knowledge they need to make better financial decisions.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- THANK YOU -->
-    <section class="thanks" data-section="Thank You">
-      <h2 class="thanks__title"><span>Thank</span> <span class="gold">you.</span></h2>
+    <!-- ============ THANK YOU ============ -->
+    <section class="thanks" data-section="Thank you" data-num="★">
+      <div class="thanks__who"><img src="/nicolas-portrait.jpg" alt="" width="780" height="1040" /><span>Nicolas Abuawad</span></div>
+      <h2 class="thanks__title"><span>Thank</span> <span><em>you.</em></span></h2>
       <p class="thanks__q">Questions?</p>
       <div class="sources">
-        <p><b>Sources</b></p>
+        <p class="sources__h">Sources</p>
         <p>OECD (2023). <i>OECD/INFE 2023 International Survey of Adult Financial Literacy.</i></p>
         <p>OECD (2024). <i>PISA 2022 Results (Volume IV): How Financially Smart Are Students?</i></p>
         <p>Kaiser, T. &amp; Menkhoff, L. (2017). <i>Does Financial Education Impact Financial Literacy and Financial Behavior, and If So, When?</i> World Bank Economic Review.</p>
-        <p class="sources__end">Personal Finance For Everyone • Passion Project • Nicolas Abuawad</p>
+        <p class="sources__end">Money Skills For Everyone · Changemakers Passion Project · Nicolas Abuawad</p>
       </div>
     </section>
   </main>
