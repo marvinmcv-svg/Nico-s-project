@@ -1,2 +1,6 @@
 import { defineConfig } from 'vite';
-export default defineConfig({ build: { chunkSizeWarningLimit: 1500 } });
+import { cloudflare } from "@cloudflare/vite-plugin";
+export default defineConfig({
+  build: { chunkSizeWarningLimit: 1500 },
+  plugins: [cloudflare()]
+});
